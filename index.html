@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Be My Valentine?</title>
+    <!-- Google fonts for a romantic look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Confetti library for celebration effect -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Floating hearts container (hearts are generated via JS) -->
+    <div id="floatingHearts"></div>
+    <div class="container">
+      <h1 class="title">Hey Love, will you be my Valentine?</h1>
+      <p class="subtitle">I made this just for you 💖</p>
+      <div class="buttons">
+        <button id="yesBtn" class="btn yes-btn">Yes</button>
+        <button id="noBtn" class="btn no-btn">No</button>
+      </div>
+      <p id="message" class="message"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
